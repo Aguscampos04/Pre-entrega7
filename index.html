@@ -1,14 +1,29 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8" />
-  <title>Mi simulador</title>
-  <link rel="stylesheet" href="css/style.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi tienda</title>
+  <link rel="stylesheet" href="css/style.css">
   <script src="js/main.js" defer></script>
 </head>
 <body>
-  <h1 id="titulo">Mi simulador</h1>
-  <button className="btn">Agregar</button>
+  <h1 id="titulo">Mi tienda</h1>
+
+  <!-- Formulario para agregar productos -->
+  <form id="formulario">
+    <input id="nombre" type="text" placeholder="Nombre" required>
+    <input id="precio" type="number" placeholder="Precio" min="1" required>
+    <button class="btn">+ Agregar</button>
+  </form>
+
+  <!-- Buscador -->
+  <input id="buscador" type="text" placeholder="Buscar producto...">
+
+  <!-- Avisos para el usuario -->
+  <p id="mensaje"></p>
+
+  <!-- Acá JavaScript dibuja los productos -->
   <div id="contenedor"></div>
 </body>
 </html>
